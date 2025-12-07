@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy>=1.4
+asyncpg
+alembic
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+httpx
+python-dotenv
+python-multipart
+pytest
+pytest-asyncio
+apscheduler
+python-dateutil
